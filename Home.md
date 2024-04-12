@@ -1,1 +1,1 @@
-Welcome to the rust4bio-midatlantic wiki!
+Welcome to the rust4bio-piedmont wiki!
