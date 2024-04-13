@@ -2,7 +2,7 @@
 
  * ["The Rust Programming Language" (aka The Book)](https://doc.rust-lang.org/book/)
  * ["Rust for Rustaceans"](https://nostarch.com/rust-rustaceans) — a book for intermediate-level Rust
- * ["Rust Atomics and Locs"](https://marabos.nl/atomics/) — the nitty-gritty concurrency stuff
+ * ["Rust Atomics and Locks"](https://marabos.nl/atomics/) — the nitty-gritty concurrency stuff
  * ["Rust Design Patterns"](https://rust-unofficial.github.io/patterns/) — common design patterns (and anti-patterns) in rust
  * ["Effective Rust"](https://www.lurklurk.org/effective-rust/)
  * ["Rustnomicon"](https://doc.rust-lang.org/nightly/nomicon/) — advanced and dark arts of Rust!
